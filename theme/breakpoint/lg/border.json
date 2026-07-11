@@ -1,0 +1,41 @@
+{
+  "borderWidth": {
+    "xs": {
+      "$type": "borderWidth",
+      "$value": "{scale.7xs}",
+      "$description": "smallest thickness for borders"
+    },
+    "sm": {
+      "$type": "borderWidth",
+      "$value": "{scale.6xs}",
+      "$description": "small thickness for borders"
+    },
+    "md": {
+      "$type": "borderWidth",
+      "$value": "{scale.5xs}",
+      "$description": "medium border thickness"
+    }
+  },
+  "radius": {
+    "none": {
+      "$type": "borderRadius",
+      "$value": "{brand.shape.none}",
+      "$description": "border radius of none"
+    },
+    "sm": {
+      "$type": "borderRadius",
+      "$value": "{brand.shape.sm}",
+      "$description": "small border radius"
+    },
+    "md": {
+      "$type": "borderRadius",
+      "$value": "{brand.shape.md}",
+      "$description": "medium border radius"
+    },
+    "lg": {
+      "$type": "borderRadius",
+      "$value": "{brand.shape.lg}",
+      "$description": "large border radius"
+    }
+  }
+}

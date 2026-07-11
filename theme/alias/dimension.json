@@ -1,0 +1,108 @@
+{
+  "alias": {
+    "size": {
+      "3xs": {
+        "$type": "sizing",
+        "$value": "{size.3xs}",
+        "$description": "extra extra extra small size unit"
+      },
+      "2xs": {
+        "$type": "sizing",
+        "$value": "{size.2xs}",
+        "$description": "extra extra small size unit"
+      },
+      "xs": {
+        "$type": "sizing",
+        "$value": "{size.xs}",
+        "$description": "extra small size unit"
+      },
+      "sm": {
+        "$type": "sizing",
+        "$value": "{size.sm}",
+        "$description": "small size unit"
+      },
+      "md": {
+        "$type": "sizing",
+        "$value": "{size.md}",
+        "$description": "medium size unit"
+      },
+      "lg": {
+        "$type": "sizing",
+        "$value": "{size.lg}",
+        "$description": "large size unit"
+      },
+      "xl": {
+        "$type": "sizing",
+        "$value": "{size.xl}",
+        "$description": "extra large size unit"
+      },
+      "2xl": {
+        "$type": "sizing",
+        "$value": "{size.2xl}",
+        "$description": "extra extra large size unit"
+      },
+      "3xl": {
+        "$type": "sizing",
+        "$value": "{size.3xl}",
+        "$description": "extra extra extra large size unit"
+      },
+      "none": {
+        "$type": "sizing",
+        "$value": "{size.none}",
+        "$description": "size of none"
+      }
+    },
+    "space": {
+      "3xs": {
+        "$type": "spacing",
+        "$value": "{space.3xs}",
+        "$description": "extra extra extra small spacing unit"
+      },
+      "2xs": {
+        "$type": "spacing",
+        "$value": "{space.2xs}",
+        "$description": "extra extra small spacing unit"
+      },
+      "xs": {
+        "$type": "spacing",
+        "$value": "{space.xs}",
+        "$description": "extra small spacing unit"
+      },
+      "sm": {
+        "$type": "spacing",
+        "$value": "{space.sm}",
+        "$description": "small spacing unit"
+      },
+      "md": {
+        "$type": "spacing",
+        "$value": "{space.md}",
+        "$description": "medium spacing unit"
+      },
+      "lg": {
+        "$type": "spacing",
+        "$value": "{space.lg}",
+        "$description": "large spacing unit"
+      },
+      "xl": {
+        "$type": "spacing",
+        "$value": "{space.xl}",
+        "$description": "extra large spacing unit"
+      },
+      "2xl": {
+        "$type": "spacing",
+        "$value": "{space.2xl}",
+        "$description": "extra extra large spacing unit"
+      },
+      "3xl": {
+        "$type": "spacing",
+        "$value": "{space.3xl}",
+        "$description": "extra extra extra large spacing unit"
+      },
+      "none": {
+        "$type": "spacing",
+        "$value": "{space.none}",
+        "$description": "spacing of none"
+      }
+    }
+  }
+}

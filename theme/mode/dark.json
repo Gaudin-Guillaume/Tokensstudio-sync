@@ -1,0 +1,231 @@
+{
+  "mode": {
+    "primary": {
+      "interaction": {
+        "$type": "color",
+        "$value": "{brand.color.role.main.primary.medium}",
+        "$description": "color that indicates interactions"
+      },
+      "onInteraction": {
+        "$type": "color",
+        "$value": "{brand.color.role.main.primary.dark}",
+        "$description": "color for elements that are placed on interactive background colors"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{brand.color.role.main.primary.medium}",
+        "$description": "background color for primary brand elements"
+      },
+      "onBrand": {
+        "$type": "color",
+        "$value": "{brand.color.role.main.primary.dark}",
+        "$description": "color for elements that are placed on primary brand background color"
+      }
+    },
+    "secondary": {
+      "interaction": {
+        "$type": "color",
+        "$value": "{brand.color.role.main.secondary.medium}",
+        "$description": "secondary interaction color for backgrounds"
+      },
+      "onInteraction": {
+        "$type": "color",
+        "$value": "{brand.color.role.main.secondary.dark}",
+        "$description": "secondary foreground color for interactions"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{brand.color.role.main.secondary.strong}",
+        "$description": "secondary brand color for backgrounds"
+      },
+      "onBrand": {
+        "$type": "color",
+        "$value": "{brand.color.role.main.secondary.dark}",
+        "$description": "color for elements that are placed on secondary brand background color"
+      }
+    },
+    "intent": {
+      "infoHighEmphasis": {
+        "$type": "color",
+        "$value": "{brand.color.role.intent.info.light}",
+        "$description": "color for elements with informational purpose of high emphasis"
+      },
+      "infoLowEmphasis": {
+        "$type": "color",
+        "$value": "{brand.color.role.intent.info.medium}",
+        "$description": "color for elements with informational purpose of low emphasis"
+      },
+      "onInfo": {
+        "$type": "color",
+        "$value": "{brand.color.role.intent.info.dark}",
+        "$description": "color for elements placed on informational purpose background"
+      },
+      "successHighEmphasis": {
+        "$type": "color",
+        "$value": "{brand.color.role.intent.success.light}",
+        "$description": "color for elements with success purpose of high emphasis"
+      },
+      "successLowEmphasis": {
+        "$type": "color",
+        "$value": "{brand.color.role.intent.success.medium}",
+        "$description": "color for elements with success purpose of low emphasis"
+      },
+      "onSuccess": {
+        "$type": "color",
+        "$value": "{brand.color.role.intent.success.dark}",
+        "$description": "color for elements placed on success purpose background"
+      },
+      "warningHighEmphasis": {
+        "$type": "color",
+        "$value": "{brand.color.role.intent.warning.light}",
+        "$description": "color for elements with warning purpose of high emphasis"
+      },
+      "warningLowEmphasis": {
+        "$type": "color",
+        "$value": "{brand.color.role.intent.warning.medium}",
+        "$description": "color for elements with warning purpose of low emphasis"
+      },
+      "onWarning": {
+        "$type": "color",
+        "$value": "{brand.color.role.intent.warning.dark}",
+        "$description": "color for elements placed on warning purpose background"
+      },
+      "criticalHighEmphasis": {
+        "$type": "color",
+        "$value": "{brand.color.role.intent.critical.light}",
+        "$description": "color for elements with critical purpose of high emphasis"
+      },
+      "criticalLowEmphasis": {
+        "$type": "color",
+        "$value": "{brand.color.role.intent.critical.medium}",
+        "$description": "color for elements with critical purpose of low emphasis"
+      },
+      "onCritical": {
+        "$type": "color",
+        "$value": "{brand.color.role.intent.critical.dark}",
+        "$description": "color for elements placed on critical purpose background"
+      }
+    },
+    "background": {
+      "body": {
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.darkest}",
+        "$description": "body background color"
+      },
+      "highEmphasis": {
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.dark}",
+        "$description": "background Color for components with high emphasis"
+      },
+      "mediumEmphasis": {
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.bold}",
+        "$description": "background Color for components with medium emphasis"
+      },
+      "lowEmphasis": {
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.medium}",
+        "$description": "background color for elements with a low emphasis"
+      }
+    },
+    "text": {
+      "default": {
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.lightest}",
+        "$description": "default text color"
+      },
+      "inverted": {
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.dark}",
+        "$description": "inverted text color"
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.medium}",
+        "$description": "text color in subtle weight"
+      }
+    },
+    "state": {
+      "disable": {
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.lighter}",
+        "$description": "background color for disabled elements"
+      },
+      "onDisable": {
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.strong}",
+        "$description": "color for elements that are placed on disabled background color"
+      },
+      "hover": {
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "type": "alpha",
+              "value": "0.16",
+              "space": "srgb"
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.lighter}",
+        "$description": "background color for state overlay of a hovered element"
+      },
+      "press": {
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "type": "alpha",
+              "value": "0.08",
+              "space": "srgb"
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.lighter}",
+        "$description": "background color for state overlay of a pressed element"
+      },
+      "select": {
+        "$type": "color",
+        "$value": "{brand.color.role.main.primary.light}",
+        "$description": "background color for selected elements"
+      },
+      "onSelect": {
+        "$type": "color",
+        "$value": "{brand.color.role.main.primary.bold}",
+        "$description": "foreground color for selected elements"
+      },
+      "selectInverted": {
+        "$type": "color",
+        "$value": "{brand.color.role.main.primary.bold}",
+        "$description": "inverted background color for selected elements"
+      },
+      "onSelectInverted": {
+        "$type": "color",
+        "$value": "{brand.color.role.main.primary.light}",
+        "$description": "inverted color for elements on selected backgrounds"
+      }
+    },
+    "border": {
+      "subtle": {
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.bold}",
+        "$description": "subtle border color"
+      },
+      "medium": {
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.medium}",
+        "$description": "medium border color"
+      },
+      "heavy": {
+        "$type": "color",
+        "$value": "{brand.color.role.neutral.light}",
+        "$description": "heavy border color"
+      },
+      "focusOutline": {
+        "$type": "color",
+        "$value": "{brand.color.role.intent.info.strong}",
+        "$description": "color for default focus outline"
+      }
+    }
+  }
+}

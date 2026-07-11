@@ -1,0 +1,26 @@
+{
+  "brand": {
+    "shape": {
+      "none": {
+        "$type": "borderRadius",
+        "$value": "0px",
+        "$description": "radius of 0"
+      },
+      "sm": {
+        "$type": "borderRadius",
+        "$value": "2px",
+        "$description": "small radius for branded shapes"
+      },
+      "md": {
+        "$type": "borderRadius",
+        "$value": "8px",
+        "$description": "medium radius for branded shapes"
+      },
+      "lg": {
+        "$type": "borderRadius",
+        "$value": "32px",
+        "$description": "large radius for branded shapes"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "screen": {
+    "maxWidth": {
+      "$type": "sizing",
+      "$value": "1440px",
+      "$description": "max-width of screensize"
+    },
+    "layout": {
+      "paddingLeftRight": {
+        "$type": "spacing",
+        "$value": "{space.xl}",
+        "$description": "horizontal wrapper padding"
+      }
+    }
+  }
+}

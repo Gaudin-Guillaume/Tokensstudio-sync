@@ -1,0 +1,89 @@
+{
+  "scale": {
+    "7xs": {
+      "$type": "dimension",
+      "$value": "1px",
+      "$description": "1st step of global dimensions sequence"
+    },
+    "6xs": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$description": "1st step of global dimensions sequence"
+    },
+    "5xs": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "2nd step of global dimensions sequence"
+    },
+    "4xs": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "3rd step of global dimensions sequence"
+    },
+    "3xs": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "4th step of global dimensions sequence"
+    },
+    "2xs": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "5th step of global dimensions sequence"
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "6th step of global dimensions sequence"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "7th step of global dimensions sequence"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "32px",
+      "$description": "8th step of global dimensions sequence"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "44px",
+      "$description": "9th step of global dimensions sequence"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "48px",
+      "$description": "10th step of global dimensions sequence"
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "52px",
+      "$description": "11th step of global dimensions sequence"
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "60px",
+      "$description": "12th step of global dimensions sequence"
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": "64px",
+      "$description": "13th step of global dimensions sequence"
+    },
+    "5xl": {
+      "$type": "dimension",
+      "$value": "72px",
+      "$description": "14th step of global dimensions sequence"
+    },
+    "6xl": {
+      "$type": "dimension",
+      "$value": "80px",
+      "$description": "15th step of global dimensions sequence"
+    },
+    "none": {
+      "$type": "dimension",
+      "$value": "0px",
+      "$description": "dimension value of none"
+    }
+  }
+}

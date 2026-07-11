@@ -1,0 +1,19 @@
+{
+  "grid": {
+    "cols": {
+      "$type": "number",
+      "$value": 12,
+      "$description": "cols of grid on breakpoint"
+    },
+    "marginLeftRight": {
+      "$type": "sizing",
+      "$value": "{size.md}",
+      "$description": "margin of grid"
+    },
+    "gutter": {
+      "$type": "spacing",
+      "$value": "{space.xs}",
+      "$description": "gutter of grid"
+    }
+  }
+}

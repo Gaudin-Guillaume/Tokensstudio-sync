@@ -1,0 +1,62 @@
+{
+  "alias": {
+    "borderWidth": {
+      "xs": {
+        "$type": "borderWidth",
+        "$value": "{borderWidth.xs}",
+        "$description": "smallest thickness for borders"
+      },
+      "sm": {
+        "$type": "borderWidth",
+        "$value": "{borderWidth.sm}",
+        "$description": "small thickness for borders"
+      },
+      "md": {
+        "$type": "borderWidth",
+        "$value": "{borderWidth.md}",
+        "$description": "medium border thickness"
+      }
+    },
+    "border": {
+      "focusOutline": {
+        "$type": "border",
+        "$value": {
+          "color": "{alias.color.border.focusOutline}",
+          "width": "{alias.borderWidth.md}",
+          "style": "solid"
+        },
+        "$description": "default outline for focused elements"
+      }
+    },
+    "radius": {
+      "none": {
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "Web": ""
+          },
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ]
+        },
+        "$type": "borderRadius",
+        "$value": "{radius.none}",
+        "$description": "border radius of none"
+      },
+      "sm": {
+        "$type": "borderRadius",
+        "$value": "{radius.sm}",
+        "$description": "small border radius"
+      },
+      "md": {
+        "$type": "borderRadius",
+        "$value": "{radius.md}",
+        "$description": "medium border radius"
+      },
+      "lg": {
+        "$type": "borderRadius",
+        "$value": "{radius.lg}",
+        "$description": "large border radius"
+      }
+    }
+  }
+}

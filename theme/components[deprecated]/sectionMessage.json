@@ -1,0 +1,69 @@
+{
+  "component": {
+    "sectionMessage": {
+      "success": {
+        "background": {
+          "$type": "color",
+          "$value": "{alias.color.intent.successHighEmphasis}",
+          "$description": "background color for success section messages"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{alias.color.intent.onSuccess}",
+          "$description": "text color for success section messages"
+        },
+        "icon": {
+          "$type": "color",
+          "$value": "{alias.color.intent.onSuccess}",
+          "$description": "icon color for success section messages"
+        }
+      },
+      "warning": {
+        "background": {
+          "$type": "color",
+          "$value": "{alias.color.intent.warningHighEmphasis}",
+          "$description": "background color for warning section messages"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{alias.color.intent.onWarning}",
+          "$description": "text color for warning section messages"
+        },
+        "icon": {
+          "$type": "color",
+          "$value": "{alias.color.intent.onWarning}",
+          "$description": "icon color for warning section messages"
+        }
+      },
+      "height": {
+        "min": {
+          "$type": "sizing",
+          "$value": "{alias.size.md}",
+          "$description": "min height of section messages"
+        }
+      },
+      "spacing": {
+        "innerY": {
+          "$type": "spacing",
+          "$value": "{alias.space.md}",
+          "$description": "top and bottom inner spacing for section messages"
+        },
+        "innerX": {
+          "$type": "spacing",
+          "$value": "{alias.space.sm}",
+          "$description": "left and right inner spacing for section messages"
+        },
+        "gap": {
+          "$type": "spacing",
+          "$value": "{alias.space.xs}",
+          "$description": "gap for separating elements in section message"
+        }
+      },
+      "borderRadius": {
+        "$type": "borderRadius",
+        "$value": "{alias.radius.md}",
+        "$description": "border radius for section messages"
+      }
+    }
+  }
+}

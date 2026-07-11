@@ -1,0 +1,18 @@
+{
+  "alias": {
+    "screen": {
+      "maxWidth": {
+        "$type": "sizing",
+        "$value": "{screen.maxWidth}",
+        "$description": "max-width of screensize"
+      },
+      "layout": {
+        "paddingLeftRight": {
+          "$type": "spacing",
+          "$value": "{screen.layout.paddingLeftRight}",
+          "$description": "horizontal wrapper padding"
+        }
+      }
+    }
+  }
+}

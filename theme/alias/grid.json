@@ -1,0 +1,21 @@
+{
+  "alias": {
+    "grid": {
+      "cols": {
+        "$type": "number",
+        "$value": "{grid.cols}",
+        "$description": "cols of grid on breakpoint"
+      },
+      "marginLeftRight": {
+        "$type": "sizing",
+        "$value": "{grid.marginLeftRight}",
+        "$description": "margin of grid"
+      },
+      "gutter": {
+        "$type": "spacing",
+        "$value": "{grid.gutter}",
+        "$description": "gutter of grid"
+      }
+    }
+  }
+}

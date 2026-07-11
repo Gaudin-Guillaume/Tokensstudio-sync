@@ -1,0 +1,233 @@
+{
+  "alias": {
+    "color": {
+      "primary": {
+        "interaction": {
+          "$type": "color",
+          "$value": "{mode.primary.interaction}",
+          "$description": "color that indicates interactions"
+        },
+        "onInteraction": {
+          "$type": "color",
+          "$value": "{mode.primary.onInteraction}",
+          "$description": "color for elements that are placed on interactive background colors"
+        },
+        "brand": {
+          "$type": "color",
+          "$value": "{mode.primary.brand}",
+          "$description": "background color for primary brand elements"
+        },
+        "onBrand": {
+          "$type": "color",
+          "$value": "{mode.primary.onBrand}",
+          "$description": "color for elements that are placed on brand background color"
+        }
+      },
+      "secondary": {
+        "interaction": {
+          "$type": "color",
+          "$value": "{mode.secondary.interaction}",
+          "$description": "secondary interaction color for backgrounds"
+        },
+        "onInteraction": {
+          "$type": "color",
+          "$value": "{mode.secondary.onInteraction}",
+          "$description": "secondary foreground color for interactions"
+        },
+        "brand": {
+          "$type": "color",
+          "$value": "{mode.secondary.brand}",
+          "$description": "secondary brand color for backgrounds"
+        },
+        "onBrand": {
+          "$type": "color",
+          "$value": "{mode.secondary.onBrand}",
+          "$description": "secondary brand color for backgrounds"
+        }
+      },
+      "intent": {
+        "infoHighEmphasis": {
+          "$type": "color",
+          "$value": "{mode.intent.infoHighEmphasis}",
+          "$description": "color for elements with informational purpose of high emphasis"
+        },
+        "infoLowEmphasis": {
+          "$type": "color",
+          "$value": "{mode.intent.infoLowEmphasis}",
+          "$description": "color for elements with informational purpose of low emphasis"
+        },
+        "onInfo": {
+          "$type": "color",
+          "$value": "{mode.intent.onInfo}",
+          "$description": "color for elements placed on informational purpose background"
+        },
+        "successHighEmphasis": {
+          "$type": "color",
+          "$value": "{mode.intent.successHighEmphasis}",
+          "$description": "color for elements with success purpose of high emphasis"
+        },
+        "successLowEmphasis": {
+          "$type": "color",
+          "$value": "{mode.intent.successLowEmphasis}",
+          "$description": "color for elements with success purpose of low emphasis"
+        },
+        "onSuccess": {
+          "$type": "color",
+          "$value": "{mode.intent.onSuccess}",
+          "$description": "color for elements placed on success purpose background"
+        },
+        "warningHighEmphasis": {
+          "$type": "color",
+          "$value": "{mode.intent.warningHighEmphasis}",
+          "$description": "color for elements with warning purpose of high emphasis"
+        },
+        "warningLowEmphasis": {
+          "$type": "color",
+          "$value": "{mode.intent.warningLowEmphasis}",
+          "$description": "color for elements with warning purpose of low emphasis"
+        },
+        "onWarning": {
+          "$type": "color",
+          "$value": "{mode.intent.onWarning}",
+          "$description": "color for elements placed on warning purpose background"
+        },
+        "criticalHighEmphasis": {
+          "$type": "color",
+          "$value": "{mode.intent.criticalHighEmphasis}",
+          "$description": "color for elements with critical purpose of high emphasis"
+        },
+        "criticalLowEmphasis": {
+          "$type": "color",
+          "$value": "{mode.intent.criticalLowEmphasis}",
+          "$description": "color for elements with critical purpose of low emphasis"
+        },
+        "onCritical": {
+          "$type": "color",
+          "$value": "{mode.intent.onCritical}",
+          "$description": "color for elements placed on critical purpose background"
+        }
+      },
+      "background": {
+        "body": {
+          "$type": "color",
+          "$value": "{mode.background.body}",
+          "$description": "body background color"
+        },
+        "highEmphasis": {
+          "$type": "color",
+          "$value": "{mode.background.highEmphasis}",
+          "$description": "background Color for components with high emphasis"
+        },
+        "mediumEmphasis": {
+          "$type": "color",
+          "$value": "{mode.background.mediumEmphasis}",
+          "$description": "background Color for components with medium emphasis"
+        },
+        "lowEmphasis": {
+          "$type": "color",
+          "$value": "{mode.background.lowEmphasis}",
+          "$description": "background color for elements with a low emphasis"
+        }
+      },
+      "text": {
+        "default": {
+          "$type": "color",
+          "$value": "{mode.text.default}",
+          "$description": "default text color"
+        },
+        "inverted": {
+          "$type": "color",
+          "$value": "{mode.text.inverted}",
+          "$description": "inverted text color"
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "{mode.text.subtle}",
+          "$description": "text color in subtle weight"
+        }
+      },
+      "state": {
+        "disable": {
+          "$type": "color",
+          "$value": "{mode.state.disable}",
+          "$description": "background color for disabled elements"
+        },
+        "onDisable": {
+          "$type": "color",
+          "$value": "{mode.state.onDisable}",
+          "$description": "color for elements that are placed on disabled background color"
+        },
+        "hover": {
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "type": "alpha",
+                "value": "0.16",
+                "space": "srgb"
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{mode.state.hover}",
+          "$description": "background color for state overlay of a hovered element"
+        },
+        "press": {
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "type": "alpha",
+                "value": "0.08",
+                "space": "srgb"
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{mode.state.press}",
+          "$description": "background color for state overlay of a pressed element"
+        },
+        "select": {
+          "$type": "color",
+          "$value": "{mode.state.select}",
+          "$description": "background color for selected elements"
+        },
+        "onSelect": {
+          "$type": "color",
+          "$value": "{mode.state.onSelect}",
+          "$description": "foreground color for selected elements"
+        },
+        "selectInverted": {
+          "$type": "color",
+          "$value": "{mode.state.selectInverted}",
+          "$description": "inverted background color for selected elements"
+        },
+        "onSelectInverted": {
+          "$type": "color",
+          "$value": "{mode.state.onSelectInverted}",
+          "$description": "inverted color for elements on selected backgrounds"
+        }
+      },
+      "border": {
+        "subtle": {
+          "$type": "color",
+          "$value": "{mode.border.subtle}",
+          "$description": "subtle border color"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "{mode.border.medium}",
+          "$description": "medium border color"
+        },
+        "heavy": {
+          "$type": "color",
+          "$value": "{mode.border.heavy}",
+          "$description": "heavy border color"
+        },
+        "focusOutline": {
+          "$type": "color",
+          "$value": "{mode.border.focusOutline}",
+          "$description": "color for default focus outline"
+        }
+      }
+    }
+  }
+}
